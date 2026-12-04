@@ -11762,9 +11762,9 @@
           },
           {
             "team": {
-              "id": 492705314,
+              "id": 2296001152,
               "name": "Invictus Gaming",
-              "acronym": "iG"
+              "acronym": "IG"
             },
             "wins": 1,
             "losses": 1,
@@ -11914,9 +11914,9 @@
           },
           {
             "team": {
-              "id": 492705314,
+              "id": 2296001152,
               "name": "Invictus Gaming",
-              "acronym": "iG"
+              "acronym": "IG"
             },
             "wins": 3,
             "losses": 1,
@@ -12510,9 +12510,9 @@
           "acronym": "GEN"
         },
         "team_b": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "score_a": 1,
         "score_b": 0,
@@ -12913,9 +12913,9 @@
         "begin_at": "2026-10-24T21:00:00+00:00",
         "end_at": "2026-10-24T21:00:00+00:00",
         "team_a": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "team_b": {
           "id": 4033713598,
@@ -12924,11 +12924,11 @@
         },
         "score_a": 1,
         "score_b": 0,
-        "winner_id": 492705314,
+        "winner_id": 2296001152,
         "games": [
           {
             "position": 1,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 30
           }
         ],
@@ -13054,17 +13054,17 @@
           "acronym": "HLE"
         },
         "team_b": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "score_a": 0,
         "score_b": 1,
-        "winner_id": 492705314,
+        "winner_id": 2296001152,
         "games": [
           {
             "position": 1,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 29
           }
         ],
@@ -13385,9 +13385,9 @@
         "begin_at": "2026-10-28T23:00:00+00:00",
         "end_at": "2026-10-28T23:00:00+00:00",
         "team_a": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "team_b": {
           "id": 1970148091,
@@ -13396,11 +13396,11 @@
         },
         "score_a": 2,
         "score_b": 1,
-        "winner_id": 492705314,
+        "winner_id": 2296001152,
         "games": [
           {
             "position": 1,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 27
           },
           {
@@ -13410,7 +13410,7 @@
           },
           {
             "position": 3,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 24
           }
         ],
@@ -13722,17 +13722,17 @@
           "acronym": "TES"
         },
         "team_b": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "score_a": 1,
         "score_b": 3,
-        "winner_id": 492705314,
+        "winner_id": 2296001152,
         "games": [
           {
             "position": 1,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 31
           },
           {
@@ -13742,12 +13742,12 @@
           },
           {
             "position": 3,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 29
           },
           {
             "position": 4,
-            "winner_id": 492705314,
+            "winner_id": 2296001152,
             "length_min": 31
           }
         ],
@@ -13903,9 +13903,9 @@
         "begin_at": "2026-11-07T22:00:00+00:00",
         "end_at": "2026-11-07T22:00:00+00:00",
         "team_a": {
-          "id": 492705314,
+          "id": 2296001152,
           "name": "Invictus Gaming",
-          "acronym": "iG"
+          "acronym": "IG"
         },
         "team_b": {
           "id": 2533266816,

@@ -256,9 +256,9 @@
       "begin_at": "2026-11-07T22:00:00+00:00",
       "end_at": "2026-11-07T22:00:00+00:00",
       "team_a": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "team_b": {
         "id": 2533266816,
@@ -301,7 +301,7 @@
       true,
       true
     ],
-    "headline": "GEN, iG 상대로 3-0 완승",
+    "headline": "GEN, IG 상대로 3-0 완승",
     "summary": [
       "젠지, Invictus Gaming 상대로 세트 스코어 3-0 승리.",
       "젠지 쪽이 한 세트도 내주지 않았다.",
@@ -314,7 +314,7 @@
     "facts": [
       "대회: 월즈 (2026 토너먼트 Semifinals)",
       "승리 팀: 젠지 (GEN)",
-      "패배 팀: Invictus Gaming (iG)",
+      "패배 팀: Invictus Gaming (IG)",
       "세트 스코어: 3-0 (5전 3선승제)",
       "젠지 쪽이 한 세트도 내주지 않았다",
       "세트별 승자: 1세트 GEN, 2세트 GEN, 3세트 GEN",
@@ -324,9 +324,9 @@
       "젠지 경기 전 최근 5경기: 5승 0패",
       "젠지 경기 전 흐름: 5연승 중",
       "경기 전 최근 맞대결: Invictus Gaming 0승, 젠지 1승",
-      "1세트 GEN(블루) 대 iG(레드): 킬 29-9, 드래곤 4-1, 바론 1-0, 타워 9-3, 교전 12회(GEN 우세 11, iG 우세 0)",
-      "2세트 GEN(블루) 대 iG(레드): 킬 26-9, 드래곤 4-1, 바론 1-0, 타워 9-1, 교전 12회(GEN 우세 9, iG 우세 2)",
-      "3세트 iG(블루) 대 GEN(레드): 킬 18-16, 드래곤 4-2, 바론 0-1, 타워 5-9, 교전 13회(iG 우세 6, GEN 우세 5)",
+      "1세트 GEN(블루) 대 IG(레드): 킬 29-9, 드래곤 4-1, 바론 1-0, 타워 9-3, 교전 12회(GEN 우세 11, IG 우세 0)",
+      "2세트 GEN(블루) 대 IG(레드): 킬 26-9, 드래곤 4-1, 바론 1-0, 타워 9-1, 교전 12회(GEN 우세 9, IG 우세 2)",
+      "3세트 IG(블루) 대 GEN(레드): 킬 18-16, 드래곤 4-2, 바론 0-1, 타워 5-9, 교전 13회(IG 우세 6, GEN 우세 5)",
       "주최 측 선정 선수: Canyon"
     ],
     "importance": 8,
@@ -347,7 +347,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: GEN, iG 상대로 3-0 완승"
+        "note": "템플릿 초안: GEN, IG 상대로 3-0 완승"
       },
       {
         "agent": "검증",
@@ -725,17 +725,17 @@
         "acronym": "TES"
       },
       "team_b": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "score_a": 1,
       "score_b": 3,
-      "winner_id": 492705314,
+      "winner_id": 2296001152,
       "games": [
         {
           "position": 1,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 31
         },
         {
@@ -745,12 +745,12 @@
         },
         {
           "position": 3,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 29
         },
         {
           "position": 4,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 31
         }
       ],
@@ -769,10 +769,10 @@
       true,
       false
     ],
-    "headline": "iG, TES 상대로 3-1 승리",
+    "headline": "IG, TES 상대로 3-1 승리",
     "summary": [
       "Invictus Gaming, Top Esports 상대로 세트 스코어 3-1 승리.",
-      "세트별 승자 1세트 iG, 2세트 TES, 3세트 iG, 4세트 iG.",
+      "세트별 승자 1세트 IG, 2세트 TES, 3세트 IG, 4세트 IG.",
       "Top Esports 경기 전 최근 5경기 3승 2패."
     ],
     "tags": [
@@ -780,19 +780,19 @@
     ],
     "facts": [
       "대회: 월즈 (2026 토너먼트 Quarterfinals)",
-      "승리 팀: Invictus Gaming (iG)",
+      "승리 팀: Invictus Gaming (IG)",
       "패배 팀: Top Esports (TES)",
       "세트 스코어: 3-1 (5전 3선승제)",
-      "세트별 승자: 1세트 iG, 2세트 TES, 3세트 iG, 4세트 iG",
+      "세트별 승자: 1세트 IG, 2세트 TES, 3세트 IG, 4세트 IG",
       "가장 긴 세트: 2세트 47분",
       "Top Esports 경기 전 최근 5경기: 3승 2패",
       "Top Esports 경기 전 흐름: 3연승 중",
       "Invictus Gaming 경기 전 최근 4경기: 3승 1패",
       "Invictus Gaming 경기 전 흐름: 3연승 중",
-      "1세트 iG(블루) 대 TES(레드): 킬 27-12, 드래곤 4-1, 바론 1-0, 타워 9-2, 교전 14회(iG 우세 9, TES 우세 3)",
-      "2세트 iG(블루) 대 TES(레드): 킬 17-20, 드래곤 4-3, 바론 0-3, 타워 4-11, 교전 15회(iG 우세 7, TES 우세 6)",
-      "3세트 TES(블루) 대 iG(레드): 킬 9-16, 드래곤 1-3, 바론 0-1, 타워 4-9, 교전 15회(TES 우세 4, iG 우세 9)",
-      "4세트 iG(블루) 대 TES(레드): 킬 16-10, 드래곤 4-1, 바론 1-0, 타워 8-0, 교전 10회(iG 우세 5, TES 우세 1)",
+      "1세트 IG(블루) 대 TES(레드): 킬 27-12, 드래곤 4-1, 바론 1-0, 타워 9-2, 교전 14회(IG 우세 9, TES 우세 3)",
+      "2세트 IG(블루) 대 TES(레드): 킬 17-20, 드래곤 4-3, 바론 0-3, 타워 4-11, 교전 15회(IG 우세 7, TES 우세 6)",
+      "3세트 TES(블루) 대 IG(레드): 킬 9-16, 드래곤 1-3, 바론 0-1, 타워 4-9, 교전 15회(TES 우세 4, IG 우세 9)",
+      "4세트 IG(블루) 대 TES(레드): 킬 16-10, 드래곤 4-1, 바론 1-0, 타워 8-0, 교전 10회(IG 우세 5, TES 우세 1)",
       "주최 측 선정 선수: Wei"
     ],
     "importance": 8,
@@ -813,7 +813,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: iG, TES 상대로 3-1 승리"
+        "note": "템플릿 초안: IG, TES 상대로 3-1 승리"
       },
       {
         "agent": "검증",
@@ -1602,9 +1602,9 @@
       "begin_at": "2026-10-28T23:00:00+00:00",
       "end_at": "2026-10-28T23:00:00+00:00",
       "team_a": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "team_b": {
         "id": 1970148091,
@@ -1613,11 +1613,11 @@
       },
       "score_a": 2,
       "score_b": 1,
-      "winner_id": 492705314,
+      "winner_id": 2296001152,
       "games": [
         {
           "position": 1,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 27
         },
         {
@@ -1627,7 +1627,7 @@
         },
         {
           "position": 3,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 24
         }
       ],
@@ -1645,7 +1645,7 @@
       false,
       true
     ],
-    "headline": "iG, 풀세트 끝에 LYON 제압",
+    "headline": "IG, 풀세트 끝에 LYON 제압",
     "summary": [
       "Invictus Gaming, LYON 상대로 세트 스코어 2-1 승리.",
       "마지막 세트까지 가는 풀세트 승부였다.",
@@ -1656,18 +1656,18 @@
     ],
     "facts": [
       "대회: 월즈 (2026 스위스 스테이지 Round 4)",
-      "승리 팀: Invictus Gaming (iG)",
+      "승리 팀: Invictus Gaming (IG)",
       "패배 팀: LYON (LYON)",
       "세트 스코어: 2-1 (3전 2선승제)",
       "마지막 세트까지 가는 풀세트 승부였다",
-      "세트별 승자: 1세트 iG, 2세트 LYON, 3세트 iG",
+      "세트별 승자: 1세트 IG, 2세트 LYON, 3세트 IG",
       "가장 긴 세트: 2세트 38분",
       "Invictus Gaming 경기 전 최근 3경기: 2승 1패",
       "Invictus Gaming 경기 전 흐름: 2연승 중",
       "LYON 경기 전 최근 5경기: 3승 2패",
-      "1세트 LYON(블루) 대 iG(레드): 킬 4-19, 드래곤 0-4, 바론 0-0, 타워 2-7, 교전 8회(LYON 우세 1, iG 우세 6)",
-      "2세트 iG(블루) 대 LYON(레드): 킬 8-18, 드래곤 3-3, 바론 1-1, 타워 3-10, 교전 13회(iG 우세 4, LYON 우세 8)",
-      "3세트 LYON(블루) 대 iG(레드): 킬 5-7, 드래곤 0-4, 바론 0-0, 타워 1-9, 교전 6회(LYON 우세 3, iG 우세 2)",
+      "1세트 LYON(블루) 대 IG(레드): 킬 4-19, 드래곤 0-4, 바론 0-0, 타워 2-7, 교전 8회(LYON 우세 1, IG 우세 6)",
+      "2세트 IG(블루) 대 LYON(레드): 킬 8-18, 드래곤 3-3, 바론 1-1, 타워 3-10, 교전 13회(IG 우세 4, LYON 우세 8)",
+      "3세트 LYON(블루) 대 IG(레드): 킬 5-7, 드래곤 0-4, 바론 0-0, 타워 1-9, 교전 6회(LYON 우세 3, IG 우세 2)",
       "주최 측 선정 선수: Wei"
     ],
     "importance": 4,
@@ -1687,7 +1687,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: iG, 풀세트 끝에 LYON 제압"
+        "note": "템플릿 초안: IG, 풀세트 끝에 LYON 제압"
       },
       {
         "agent": "검증",
@@ -2528,17 +2528,17 @@
         "acronym": "HLE"
       },
       "team_b": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "score_a": 0,
       "score_b": 1,
-      "winner_id": 492705314,
+      "winner_id": 2296001152,
       "games": [
         {
           "position": 1,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 29
         }
       ],
@@ -2555,22 +2555,22 @@
       true,
       false
     ],
-    "headline": "iG, HLE 상대로 1-0 승리",
+    "headline": "IG, HLE 상대로 1-0 승리",
     "summary": [
       "Invictus Gaming, 한화생명e스포츠 상대로 세트 스코어 1-0 승리.",
-      "세트별 승자 1세트 iG.",
+      "세트별 승자 1세트 IG.",
       "한화생명e스포츠 경기 전 최근 5경기 2승 3패."
     ],
     "tags": [],
     "facts": [
       "대회: 월즈 (2026 스위스 스테이지 Round 3)",
-      "승리 팀: Invictus Gaming (iG)",
+      "승리 팀: Invictus Gaming (IG)",
       "패배 팀: 한화생명e스포츠 (HLE)",
       "세트 스코어: 1-0 (1전 1선승제)",
-      "세트별 승자: 1세트 iG",
+      "세트별 승자: 1세트 IG",
       "한화생명e스포츠 경기 전 최근 5경기: 2승 3패",
       "Invictus Gaming 경기 전 최근 2경기: 1승 1패",
-      "1세트 iG(블루) 대 HLE(레드): 킬 29-9, 드래곤 4-0, 바론 0-1, 타워 7-3, 교전 13회(iG 우세 9, HLE 우세 3)"
+      "1세트 IG(블루) 대 HLE(레드): 킬 29-9, 드래곤 4-0, 바론 0-1, 타워 7-3, 교전 13회(IG 우세 9, HLE 우세 3)"
     ],
     "importance": 3,
     "reasons": [
@@ -2588,7 +2588,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: iG, HLE 상대로 1-0 승리"
+        "note": "템플릿 초안: IG, HLE 상대로 1-0 승리"
       },
       {
         "agent": "검증",
@@ -2904,9 +2904,9 @@
       "begin_at": "2026-10-24T21:00:00+00:00",
       "end_at": "2026-10-24T21:00:00+00:00",
       "team_a": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "team_b": {
         "id": 4033713598,
@@ -2915,11 +2915,11 @@
       },
       "score_a": 1,
       "score_b": 0,
-      "winner_id": 492705314,
+      "winner_id": 2296001152,
       "games": [
         {
           "position": 1,
-          "winner_id": 492705314,
+          "winner_id": 2296001152,
           "length_min": 30
         }
       ],
@@ -2935,23 +2935,23 @@
       false,
       false
     ],
-    "headline": "iG, TSW 상대로 1-0 승리",
+    "headline": "IG, TSW 상대로 1-0 승리",
     "summary": [
       "Invictus Gaming, Team Secret Whales 상대로 세트 스코어 1-0 승리.",
-      "세트별 승자 1세트 iG.",
+      "세트별 승자 1세트 IG.",
       "Invictus Gaming 경기 전 최근 1경기 0승 1패."
     ],
     "tags": [],
     "facts": [
       "대회: 월즈 (2026 스위스 스테이지 Round 2)",
-      "승리 팀: Invictus Gaming (iG)",
+      "승리 팀: Invictus Gaming (IG)",
       "패배 팀: Team Secret Whales (TSW)",
       "세트 스코어: 1-0 (1전 1선승제)",
-      "세트별 승자: 1세트 iG",
+      "세트별 승자: 1세트 IG",
       "Invictus Gaming 경기 전 최근 1경기: 0승 1패",
       "Team Secret Whales 경기 전 최근 5경기: 1승 4패",
       "Team Secret Whales 경기 전 흐름: 2연패 중",
-      "1세트 TSW(블루) 대 iG(레드): 킬 12-21, 드래곤 1-3, 바론 0-1, 타워 3-9, 교전 14회(TSW 우세 6, iG 우세 8)"
+      "1세트 TSW(블루) 대 IG(레드): 킬 12-21, 드래곤 1-3, 바론 0-1, 타워 3-9, 교전 14회(TSW 우세 6, IG 우세 8)"
     ],
     "importance": 3,
     "reasons": [
@@ -2969,7 +2969,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: iG, TSW 상대로 1-0 승리"
+        "note": "템플릿 초안: IG, TSW 상대로 1-0 승리"
       },
       {
         "agent": "검증",
@@ -3998,9 +3998,9 @@
         "acronym": "GEN"
       },
       "team_b": {
-        "id": 492705314,
+        "id": 2296001152,
         "name": "Invictus Gaming",
-        "acronym": "iG"
+        "acronym": "IG"
       },
       "score_a": 1,
       "score_b": 0,
@@ -4022,7 +4022,7 @@
       true
     ],
     "recent_b": [],
-    "headline": "GEN, iG 상대로 1-0 승리",
+    "headline": "GEN, IG 상대로 1-0 승리",
     "summary": [
       "젠지, Invictus Gaming 상대로 세트 스코어 1-0 승리.",
       "세트별 승자 1세트 GEN.",
@@ -4032,12 +4032,12 @@
     "facts": [
       "대회: 월즈 (2026 스위스 스테이지 Round 1)",
       "승리 팀: 젠지 (GEN)",
-      "패배 팀: Invictus Gaming (iG)",
+      "패배 팀: Invictus Gaming (IG)",
       "세트 스코어: 1-0 (1전 1선승제)",
       "세트별 승자: 1세트 GEN",
       "젠지 경기 전 최근 5경기: 4승 1패",
       "젠지 경기 전 흐름: 3연승 중",
-      "1세트 iG(블루) 대 GEN(레드): 킬 10-22, 드래곤 0-4, 바론 0-1, 타워 2-9, 교전 13회(iG 우세 2, GEN 우세 8)"
+      "1세트 IG(블루) 대 GEN(레드): 킬 10-22, 드래곤 0-4, 바론 0-1, 타워 2-9, 교전 13회(IG 우세 2, GEN 우세 8)"
     ],
     "importance": 3,
     "reasons": [
@@ -4055,7 +4055,7 @@
       },
       {
         "agent": "작성",
-        "note": "템플릿 초안: GEN, iG 상대로 1-0 승리"
+        "note": "템플릿 초안: GEN, IG 상대로 1-0 승리"
       },
       {
         "agent": "검증",
